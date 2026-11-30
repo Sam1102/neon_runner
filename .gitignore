@@ -1,0 +1,13 @@
+# environnement Python (se recrée avec : pip install -r requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# courbes TensorBoard et journal d'entraînement
+runs/
+train.log
+
+# IA : on ne garde que la meilleure
+models/*
+!models/best.zip
